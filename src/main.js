@@ -1,0 +1,1 @@
+import {Engine} from "./engine.js";import {UI} from "./ui.js";const canvas=document.getElementById("gameCanvas");const ui=new UI();const game=new Engine(canvas,ui);window.hydraAstrolabe={game,version:"1.0.0"};
