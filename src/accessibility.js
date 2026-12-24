@@ -1,0 +1,1 @@
+export function announce(message){const live=document.getElementById("toast");if(!live)return;live.textContent=message;live.classList.add("show");clearTimeout(announce.timer);announce.timer=setTimeout(()=>live.classList.remove("show"),1700)}export function setCanvasLabel(canvas,message){canvas.setAttribute("aria-label",message)}
