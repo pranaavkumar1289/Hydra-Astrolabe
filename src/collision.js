@@ -1,0 +1,1 @@
+import {pointDistance} from "./math.js";export function circleHitsLock(point,locks,padding=0){return locks.some(lock=>pointDistance(point,lock)<lock.r+padding)}export function ringTouchesLock(ring,locks){return locks.some(lock=>pointDistance(ring,lock)<ring.radius*.45+lock.r)}
